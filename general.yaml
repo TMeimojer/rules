@@ -70,7 +70,7 @@ dns:
     ipcidr:
       - 240.0.0.0/4
     domain:
-      - +.google.+
+      - +.google.com
       - +.googleapis.com
       - +.googlevideo.com
       - +.gstatic.cn
